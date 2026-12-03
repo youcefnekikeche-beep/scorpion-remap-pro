@@ -318,5 +318,25 @@
     "email_verified": 1,
     "email_code": "000000",
     "email_verified_at": null
+  },
+  {
+    "id": 17,
+    "full_name": "CESAR",
+    "workshop_name": "CESAR",
+    "phone": "08878777873",
+    "email": "secar@gmail.com",
+    "wilaya_country": "SICAR",
+    "password_hash": "f80eb9cbf5c133a2710de4fe0dfea198cab3d20a35355e24d58d6765fbd6a527",
+    "tokens": 10,
+    "role": "user",
+    "ip_address": "157.100.198.100",
+    "is_active": 1,
+    "created_at": "2026-12-03 03:17:05",
+    "whatsapp_verified": 1,
+    "whatsapp_code": "000000",
+    "whatsapp_verified_at": null,
+    "email_verified": 1,
+    "email_code": "000000",
+    "email_verified_at": null
   }
 ]
