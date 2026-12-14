@@ -338,5 +338,25 @@
     "email_verified": 1,
     "email_code": "000000",
     "email_verified_at": null
+  },
+  {
+    "id": 18,
+    "full_name": "Rodney",
+    "workshop_name": "Brooks",
+    "phone": "8023326383",
+    "email": "rbrooks@performanceunlim.com",
+    "wilaya_country": "Bridgewater Corners",
+    "password_hash": "88cd984c5813da7904b6c28a7c4fdda4a6f3dfce1ab0943a9573564e2a3d9e5d",
+    "tokens": 10,
+    "role": "user",
+    "ip_address": "50.199.224.118",
+    "is_active": 1,
+    "created_at": "2026-12-14 00:18:20",
+    "whatsapp_verified": 1,
+    "whatsapp_code": "000000",
+    "whatsapp_verified_at": null,
+    "email_verified": 1,
+    "email_code": "000000",
+    "email_verified_at": null
   }
 ]
